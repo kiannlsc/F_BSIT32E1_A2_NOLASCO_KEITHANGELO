@@ -1,13 +1,41 @@
-:root {
-  --bg: #f7f8fb;
+:root,
+:root[data-theme='midnight'] {
+  --bg: #0f172a;
+  --surface: #111c33;
+  --surface-muted: #1e2a48;
+  --text: #b7c2d8;
+  --text-h: #f8fafc;
+  --border: #334155;
+  --brand: #38bdf8;
+  --brand-contrast: #0f172a;
+  --shadow-soft: 0 10px 25px rgba(15, 23, 42, 0.35);
+}
+
+:root[data-theme='emerald'] {
+  --bg: #ecfdf5;
   --surface: #ffffff;
-  --surface-muted: #f4f6fb;
-  --text: #4b5563;
-  --text-h: #111827;
-  --border: #dbe1ec;
-  --brand: #2563eb;
-  --brand-contrast: #ffffff;
-  --shadow-soft: 0 4px 18px rgba(17, 24, 39, 0.06);
+  --surface-muted: #d1fae5;
+  --text: #166534;
+  --text-h: #064e3b;
+  --border: #6ee7b7;
+  --brand: #059669;
+  --brand-contrast: #ecfdf5;
+  --shadow-soft: 0 10px 25px rgba(5, 150, 105, 0.2);
+}
+
+:root[data-theme='solarized'] {
+  --bg: #fdf6e3;
+  --surface: #fffaf0;
+  --surface-muted: #f4e8c7;
+  --text: #586e75;
+  --text-h: #3d4d52;
+  --border: #d8c59d;
+  --brand: #cb4b16;
+  --brand-contrast: #fffaf0;
+  --shadow-soft: 0 10px 25px rgba(101, 123, 131, 0.2);
+}
+
+:root {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.5;
   font-weight: 400;
@@ -22,6 +50,7 @@
 body {
   margin: 0;
   background: var(--bg);
+  color: var(--text);
 }
 
 h1,
